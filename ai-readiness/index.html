@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Organisation AI Readiness Tool</title>
-<meta name="claude:search" content="The Organisation AI Readiness Tool checks one business workflow. A director or adviser answers safety gates and ten evidence questions across five pillars, enters volumes and costs into a live return calculator, and gets a scored decision with a 30 day plan. Laid out like an institutional research and data page in deep green with a gold accent, with key indicator cards, a section menu, a published scoring method and an optional step to save the result to the benchmark with a first name and email.">
+<meta name="claude:search" content="The Organisation AI Readiness Tool checks one business workflow. A director or adviser answers safety gates and ten evidence questions across five pillars, enters volumes and costs into a live return calculator, and gets a scored decision with a 30 day plan. Laid out like an institutional research and data page in deep green with a gold accent, with key indicator cards, a section menu, a published scoring method and an optional full report by email and a separate anonymous benchmark submission.">
 <meta name="description" content="Check whether one job in your organisation is ready for AI. Readiness score across five pillars, an honest return in pounds and a 30 day plan. Free, about eight minutes.">
 <link rel="canonical" href="https://greatbusinessplatforms.com/ai-readiness/">
 <meta property="og:title" content="Organisation AI Readiness Tool | Great Business Platforms">
@@ -253,12 +253,15 @@ footer .legal{border-top:1px solid #2f5a42;padding-top:14px;font-size:13px}
 
 <details id="about">
  <summary>Data and benchmark</summary>
- <p>Nothing is stored unless you choose to save your result. When you do, we keep your first name and email with your answers: the job, sector, size band, location, gate answers, scores, calculator inputs and the month. Our form host, Netlify, also records standard technical details such as IP address and browser type.</p>
- <p>We use your name and email to follow up with you about your result. We only send wider news if you tick that separate box. Published benchmarks use answers only, in aggregate, never names or emails. To see, correct or delete your entry, use the <a href="https://greatbusinessplatforms.com/#contact-global-desks">contact form</a>.</p>
+ <p>Nothing is stored unless you choose. There are two separate choices.</p>
+ <p><b>Full report by email.</b> We keep your first name, email and answers so we can send your report, and we may contact you about it. We only send wider insights if you tick that separate box.</p>
+ <p><b>Benchmark.</b> We keep your answers without a name or email: the job, sector, size band, location, gate answers, scores, calculator inputs and the month. Published benchmarks use these only in aggregate.</p>
+ <p>Our form host, Netlify, also records standard technical details such as IP address and browser type with each entry. To see, correct or delete your data, use the <a href="https://greatbusinessplatforms.com/#contact-global-desks">contact form</a>.</p>
  <p>We publish a benchmark for a segment only when it holds enough results to say something reliable, and we publish the method and sample size beside every figure. Until then, your result is compared with nothing invented.</p>
 </details>
 
-<form name="gbp-readiness" data-netlify="true" netlify-honeypot="hp" hidden><input name="first_name"><input name="email" type="email"><input name="news_opt_in"><input name="payload"><input name="hp"></form>
+<form name="gbp-readiness" data-netlify="true" netlify-honeypot="hp" hidden><input name="payload"><input name="hp"></form>
+<form name="gbp-report" data-netlify="true" netlify-honeypot="hp" hidden><input name="first_name"><input name="email" type="email"><input name="news_opt_in"><input name="payload"><input name="hp"></form>
 </main>
 </div>
 
@@ -408,13 +411,19 @@ $("form").onsubmit=e=>{e.preventDefault();
   <div class="box"><h3>${gaps.length?"Your top gaps, in order":"Gaps"}</h3>${gaps.length?`<ol class="gaps">${gaps.map(x=>`<li>${Q[x.i][1]} <span class="hint">(${PILLARS[Math.floor(x.i/2)].n}, now: ${LEVELS[ans[x.i]].toLowerCase()})</span></li>`).join("")}</ol>`:`<p>No gaps to close for this decision.</p>`}</div>
  </div>
  <div class="optin">
-  <h3>Save your result and join the benchmark</h3>
-  <p class="hint">Optional. Your result above is yours whether or not you save it.</p>
+  <h3>Send me my full report</h3>
+  <p class="hint">Your score, pillar breakdown, return in pounds, 30 day plan and top gaps, by email. Optional: your result above is yours either way.</p>
   <div class="grid"><label>First name<input id="fname" autocomplete="given-name" maxlength="60"></label><label>Email<input id="email" type="email" autocomplete="email" maxlength="120"></label></div>
-  <label class="chk" style="margin-top:14px"><input type="checkbox" id="consent"> <span>Save my first name, email and answers with Great Business Platforms. My answers can be used, without my name or email, in a published benchmark. <a href="#about">How we handle the data</a>.</span></label>
+  <label class="chk" style="margin-top:14px"><input type="checkbox" id="consent"> <span>Email my report to this address. Great Business Platforms may contact me about this report. <a href="#about">How we handle the data</a>.</span></label>
   <label class="chk" style="margin-top:10px"><input type="checkbox" id="news"> <span>Also send me occasional AI readiness insights. I can unsubscribe at any time.</span></label>
-  <div class="actions"><button type="button" class="btn" id="send" disabled>Save my result</button></div>
+  <div class="actions"><button type="button" class="btn" id="send" disabled>Email my report</button></div>
   <p class="status" id="status"></p>
+ </div>
+ <div class="optin">
+  <h3>Add your answers to the benchmark</h3>
+  <label class="chk"><input type="checkbox" id="bench"> <span>Add my answers to the Great Business Platforms benchmark, without my name or email. They are used only in aggregate, in published results.</span></label>
+  <div class="actions"><button type="button" class="btn" id="bsend" disabled>Add my answers</button></div>
+  <p class="status" id="bstatus"></p>
  </div>
  <div class="actions">
   <button type="button" class="btn" id="copy">Copy my result</button>
@@ -430,13 +439,17 @@ $("form").onsubmit=e=>{e.preventDefault();
  const payload={v:CONFIG.version,mode,ym:new Date().getFullYear()+"-"+String(new Date().getMonth()+1).padStart(2,"0"),job:JOBS[job][0],sector:$("sector").value,size:$("size").value,place:$("nation").value,...g,answers:ans.slice(),pillars:sc.ps,readiness:sc.total,decision:d,
   roi:Object.fromEntries(["vol","now","simple","ai","rate","sw","setup","months","real","hours","net","net1","be"].map(k=>[k,isFinite(r[k])?Math.round(r[k]*10)/10:null]))};
  $("send").onclick=async()=>{$("send").disabled=true;$("status").textContent="Submitting…";
-  const ok=await save(payload,{first_name:$("fname").value.trim(),email:$("email").value.trim(),news_opt_in:$("news").checked?"yes":"no"});$("status").textContent=ok?"Thank you, "+$("fname").value.trim()+". Your result is saved.":"We could not save from this page. Nothing was stored. Your result above is unchanged.";
+  const ok=await save("gbp-report",{first_name:$("fname").value.trim(),email:$("email").value.trim(),news_opt_in:$("news").checked?"yes":"no",payload:JSON.stringify(payload)});$("status").textContent=ok?"Thank you, "+$("fname").value.trim()+". Your report is on its way. Check your spam folder if it has not arrived in 10 minutes.":"We could not send from this page. Nothing was stored. Your result above is unchanged.";
   if(!ok)$("send").disabled=false;};
+ $("bench").onchange=e=>{$("bsend").disabled=!e.target.checked};
+ $("bsend").onclick=async()=>{$("bsend").disabled=true;$("bstatus").textContent="Submitting…";
+  const ok=await save("gbp-readiness",{payload:JSON.stringify(payload)});$("bstatus").textContent=ok?"Thank you. Your answers are in the benchmark dataset.":"We could not submit from this page. Nothing was stored.";
+  if(!ok)$("bsend").disabled=false;};
  $("report").focus();$("report").scrollIntoView();};
 
-async function save(p,who){
- if(CONFIG.endpoint){try{const res=await fetch(CONFIG.endpoint,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({...who,result:p})});if(res.ok)return true}catch(e){}}
- if(/^https?:$/.test(location.protocol)&&!/claude\.ai|claudeusercontent/.test(location.hostname)){try{const res=await fetch(location.pathname,{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams({"form-name":"gbp-readiness",...who,payload:JSON.stringify(p)}).toString()});if(res.ok)return true}catch(e){}}
+async function save(form,fields){
+ if(CONFIG.endpoint){try{const res=await fetch(CONFIG.endpoint,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({form,...fields})});if(res.ok)return true}catch(e){}}
+ if(/^https?:$/.test(location.protocol)&&!/claude\.ai|claudeusercontent/.test(location.hostname)){try{const res=await fetch(location.pathname,{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams({"form-name":form,...fields}).toString()});if(res.ok)return true}catch(e){}}
  return false}
 }
 </script>
