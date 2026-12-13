@@ -44,13 +44,24 @@
       "isPartOf": {
         "@id": "https://greatbusinessplatforms.com/#website"
       },
+      "publisher": {
+        "@id": "https://greatbusinessplatforms.com/#organization"
+      },
       "about": {
+        "@id": "https://greatbusinessplatforms.com/ai-training/#service"
+      },
+      "mainEntity": {
         "@id": "https://greatbusinessplatforms.com/ai-training/#service"
       },
       "breadcrumb": {
         "@id": "https://greatbusinessplatforms.com/ai-training/#breadcrumb"
       },
-      "primaryImageOfPage": "https://greatbusinessplatforms.com/og-image.png",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://greatbusinessplatforms.com/og-image.png",
+        "width": 1200,
+        "height": 630
+      },
       "speakable": {
         "@type": "SpeakableSpecification",
         "cssSelector": [
@@ -81,37 +92,26 @@
     {
       "@type": "Service",
       "@id": "https://greatbusinessplatforms.com/ai-training/#service",
-      "name": "AI Training",
-      "serviceType": "AI training",
-      "description": "Corporate AI workshops and role-specific AI training: ChatGPT, Claude, Gemini and Microsoft Copilot training for marketing, HR and finance teams, Claude Training for Productivity, prompt engineering for business, AI literacy and safe AI use.",
+      "name": "AI Training for Teams",
+      "serviceType": "Corporate Artificial Intelligence Training",
       "url": "https://greatbusinessplatforms.com/ai-training/",
+      "description": "Practical, role-specific corporate AI training for marketing, HR and finance teams on Microsoft Copilot, Claude, ChatGPT and Gemini, including Super Productivity in Marketing with AI and Claude Training for Productivity, prompt engineering for business, AI literacy for employees and safe AI use within UK GDPR. No coding required.",
       "provider": {
-        "@type": [
-          "Organization",
-          "ProfessionalService"
-        ],
+        "@type": "Organization",
         "@id": "https://greatbusinessplatforms.com/#organization",
         "name": "Great Business Platforms",
-        "url": "https://greatbusinessplatforms.com/",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "London",
-          "addressCountry": "GB"
-        }
+        "url": "https://greatbusinessplatforms.com/"
       },
-      "areaServed": [
-        {
-          "@type": "Country",
-          "name": "United Kingdom"
-        },
-        {
-          "@type": "City",
-          "name": "London"
-        }
-      ],
+      "areaServed": {
+        "@type": "Country",
+        "name": "United Kingdom"
+      },
       "audience": {
         "@type": "BusinessAudience",
         "audienceType": "HR directors, learning and development leads and department heads"
+      },
+      "isRelatedTo": {
+        "@id": "https://greatbusinessplatforms.com/ai-consultancy/#service"
       }
     },
     {
@@ -175,7 +175,10 @@
             "text": "Book a complimentary 30-minute session or email aao@greatbusinessplatforms.com. Tell us the team, the tools you own and the result you want, and we will recommend the right course."
           }
         }
-      ]
+      ],
+      "isPartOf": {
+        "@id": "https://greatbusinessplatforms.com/ai-training/#webpage"
+      }
     }
   ]
 }

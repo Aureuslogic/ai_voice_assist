@@ -46,128 +46,127 @@
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": [
-        "Organization",
-        "ProfessionalService"
-      ],
+      "@type": "Organization",
       "@id": "https://greatbusinessplatforms.com/#organization",
       "name": "Great Business Platforms",
-      "legalName": "Great Business Platforms Ltd",
+      "legalName": "GREAT BUSINESS PLATFORMS LIMITED",
+      "alternateName": "Great Business Platforms Ltd",
       "url": "https://greatbusinessplatforms.com/",
       "email": "aao@greatbusinessplatforms.com",
-      "logo": "https://greatbusinessplatforms.com/apple-touch-icon.png",
-      "image": "https://greatbusinessplatforms.com/og-image.png",
+      "description": "London-based AI consultancy and corporate AI training provider. Great Business Platforms helps UK SMEs and leadership teams find where AI earns its keep in their business, then builds it and trains their people to use it.",
       "slogan": "One Mission. Exceptional Business.",
-      "description": "London-based AI consultancy and AI training provider. Great Business Platforms audits business workflows, builds AI automation into existing tools and trains teams to use AI well and safely.",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://greatbusinessplatforms.com/images/gbp-logo.png",
+        "contentUrl": "https://greatbusinessplatforms.com/images/gbp-logo.png",
+        "width": 1200,
+        "height": 400
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://greatbusinessplatforms.com/og-image.png",
+        "contentUrl": "https://greatbusinessplatforms.com/og-image.png",
+        "width": 1200,
+        "height": 630
+      },
+      "foundingDate": "2013-08-22",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "UK Companies House company number",
+        "value": "08660704"
+      },
+      "founder": {
+        "@id": "https://samonigbanjo.com/#person"
+      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "London",
         "addressCountry": "GB"
       },
-      "areaServed": [
-        {
-          "@type": "Country",
-          "name": "United Kingdom"
-        },
-        {
-          "@type": "City",
-          "name": "London"
-        }
-      ],
-      "identifier": {
-        "@type": "PropertyValue",
-        "propertyID": "Companies House",
-        "value": "08660704"
+      "areaServed": {
+        "@type": "Country",
+        "name": "United Kingdom"
       },
-      "founder": {
-        "@id": "https://greatbusinessplatforms.com/#sam-onigbanjo"
-      },
-      "knowsAbout": [
-        "AI consultancy",
-        "AI training",
-        "AI workflow automation",
-        "AI readiness assessment",
-        "AI implementation roadmap",
-        "AI integration services",
-        "Voice AI agents",
-        "Prompt engineering for business",
-        "Corporate AI workshops",
-        "Microsoft Copilot training",
-        "Claude training",
-        "ChatGPT training for marketing teams",
-        "AI training for HR teams",
-        "AI training for finance teams",
-        "AI literacy training",
-        "AI adoption",
-        "AI enablement",
-        "Go-to-market strategy"
-      ],
       "contactPoint": {
         "@type": "ContactPoint",
-        "contactType": "sales",
+        "contactType": "Business enquiries",
         "email": "aao@greatbusinessplatforms.com",
         "areaServed": "GB",
-        "availableLanguage": "en"
+        "availableLanguage": "English"
       },
+      "knowsAbout": [
+        "Artificial Intelligence Consultancy",
+        "Corporate AI Training",
+        "AI Workflow Automation",
+        "Business Process Automation",
+        "Agentic AI",
+        "Voice AI Agents",
+        "AI Readiness Assessments",
+        "Responsible AI Adoption",
+        "Microsoft Copilot Training",
+        "ChatGPT Training",
+        "Claude Training",
+        "Google Gemini Training",
+        "Go-To-Market Strategy"
+      ],
+      "sameAs": [
+        "https://find-and-update.company-information.service.gov.uk/company/08660704"
+      ],
       "hasOfferCatalog": {
-        "@type": "OfferCatalog",
-        "name": "AI consultancy and AI training services",
-        "itemListElement": [
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@id": "https://greatbusinessplatforms.com/#ai-consultancy"
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@id": "https://greatbusinessplatforms.com/#ai-training"
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Business Workflow Development",
-              "description": "Four-stage programme: Process Audit, System Design, Build and Deploy, Team Enablement."
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Super Productivity in Marketing with AI",
-              "description": "Seven-module AI training programme for marketing teams and business owners. No coding required."
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Business Growth Architecture",
-              "description": "Go-to-market strategy built on the S.C.A.L.E Model."
-            }
-          }
-        ]
+        "@id": "https://greatbusinessplatforms.com/#service-catalogue"
       }
     },
     {
       "@type": "Person",
-      "@id": "https://greatbusinessplatforms.com/#sam-onigbanjo",
+      "@id": "https://samonigbanjo.com/#person",
       "name": "Sam Onigbanjo",
-      "jobTitle": "Chief Executive Officer",
+      "givenName": "Sam",
+      "familyName": "Onigbanjo",
+      "honorificSuffix": "MABM",
+      "jobTitle": "Founder and Chief Executive Officer",
+      "url": "https://samonigbanjo.com/",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://greatbusinessplatforms.com/images/sam-onigbanjo.webp",
+        "contentUrl": "https://greatbusinessplatforms.com/images/sam-onigbanjo.webp",
+        "width": 600,
+        "height": 600
+      },
+      "description": "Founder and CEO of Great Business Platforms, Go-To-Market Architect and Enterprise Nation Accredited AI Adviser. Member of the Association of Business Mentors and Saïd Business School, University of Oxford alumni (Venture Finance and Entrepreneurialism). Works on applied AI, corporate AI training, business automation and commercial growth.",
       "worksFor": {
         "@id": "https://greatbusinessplatforms.com/#organization"
       },
-      "honorificSuffix": "MABM",
       "alumniOf": {
-        "@type": "CollegeOrUniversity",
-        "name": "Saïd Business School, University of Oxford"
+        "@type": "EducationalOrganization",
+        "name": "Saïd Business School, University of Oxford",
+        "url": "https://www.sbs.ox.ac.uk/"
       },
+      "memberOf": {
+        "@type": "Organization",
+        "name": "Association of Business Mentors",
+        "url": "https://associationofbusinessmentors.org/"
+      },
+      "hasCredential": [
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "Enterprise Nation Accredited AI Adviser",
+          "credentialCategory": "Accreditation"
+        }
+      ],
+      "knowsAbout": [
+        "Artificial Intelligence",
+        "Agentic AI",
+        "Corporate AI Training",
+        "AI Workflow Automation",
+        "AI Adoption Strategy",
+        "Go-To-Market Strategy",
+        "Business Mentoring",
+        "Commercial Strategy",
+        "Business Process Optimisation"
+      ],
       "sameAs": [
         "https://www.linkedin.com/in/samonigbanjo/",
-        "https://www.samonigbanjo.com"
+        "https://www.enterprisenation.com/get-connected/3221d7aa-sam-onigbanjo-1/"
       ]
     },
     {
@@ -175,6 +174,7 @@
       "@id": "https://greatbusinessplatforms.com/#website",
       "url": "https://greatbusinessplatforms.com/",
       "name": "Great Business Platforms",
+      "alternateName": "Great Business Platforms Ltd",
       "inLanguage": "en-GB",
       "publisher": {
         "@id": "https://greatbusinessplatforms.com/#organization"
@@ -193,7 +193,18 @@
       "about": {
         "@id": "https://greatbusinessplatforms.com/#organization"
       },
-      "primaryImageOfPage": "https://greatbusinessplatforms.com/og-image.png",
+      "publisher": {
+        "@id": "https://greatbusinessplatforms.com/#organization"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://greatbusinessplatforms.com/og-image.png",
+        "width": 1200,
+        "height": 630
+      },
+      "mentions": {
+        "@id": "https://greatbusinessplatforms.com/#scale-model"
+      },
       "speakable": {
         "@type": "SpeakableSpecification",
         "cssSelector": [
@@ -204,56 +215,112 @@
       }
     },
     {
-      "@type": "Service",
-      "@id": "https://greatbusinessplatforms.com/#ai-consultancy",
-      "name": "AI Consultancy for Business",
-      "serviceType": "AI consultancy",
-      "description": "AI readiness assessment, AI workflow audit, AI implementation roadmap, AI workflow automation and AI integration into email, CRM, proposals, scheduling and customer enquiries, including Voice AI agents.",
-      "provider": {
-        "@id": "https://greatbusinessplatforms.com/#organization"
-      },
-      "mainEntityOfPage": "https://greatbusinessplatforms.com/ai-consultancy/",
-      "areaServed": [
+      "@type": "OfferCatalog",
+      "@id": "https://greatbusinessplatforms.com/#service-catalogue",
+      "name": "AI Consultancy, Corporate AI Training and Business Growth Services",
+      "itemListElement": [
         {
-          "@type": "Country",
-          "name": "United Kingdom"
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "@id": "https://greatbusinessplatforms.com/ai-consultancy/#service",
+            "name": "AI Consultancy for UK Businesses",
+            "url": "https://greatbusinessplatforms.com/ai-consultancy/"
+          }
         },
         {
-          "@type": "City",
-          "name": "London"
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "@id": "https://greatbusinessplatforms.com/ai-training/#service",
+            "name": "AI Training for Teams",
+            "url": "https://greatbusinessplatforms.com/ai-training/"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@id": "https://greatbusinessplatforms.com/#business-workflow-development"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@id": "https://greatbusinessplatforms.com/#super-productivity-in-marketing-with-ai"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@id": "https://greatbusinessplatforms.com/#business-growth"
+          }
         }
-      ],
-      "audience": {
-        "@type": "BusinessAudience",
-        "audienceType": "Founders, chief executives, chief technology officers and operations directors"
-      },
-      "url": "https://greatbusinessplatforms.com/ai-consultancy/"
+      ]
     },
     {
       "@type": "Service",
-      "@id": "https://greatbusinessplatforms.com/#ai-training",
-      "name": "AI Training for Teams",
-      "serviceType": "AI training",
-      "description": "Corporate AI workshops and role-specific AI training for employees: ChatGPT, Claude, Gemini and Microsoft Copilot training for marketing, HR and finance teams, Claude Training for Productivity, prompt engineering for business, AI literacy and safe AI use within UK GDPR.",
+      "@id": "https://greatbusinessplatforms.com/#business-workflow-development",
+      "name": "Business Workflow Development",
+      "serviceType": "Business process automation programme",
+      "url": "https://greatbusinessplatforms.com/#programmes",
+      "description": "Four-stage operational programme (Process Audit, System Design, Build and Deploy, and Team Enablement) that maps every recurring task, connects CRM and communication tools and automates repetitive handoffs. Covers business process mapping and friction audit, AI-powered task and communication automation, CRM and tool ecosystem integration, Standard Operating Procedures for scale and recurring manual process elimination.",
       "provider": {
         "@id": "https://greatbusinessplatforms.com/#organization"
       },
-      "mainEntityOfPage": "https://greatbusinessplatforms.com/ai-training/",
-      "areaServed": [
-        {
-          "@type": "Country",
-          "name": "United Kingdom"
-        },
-        {
-          "@type": "City",
-          "name": "London"
-        }
-      ],
+      "areaServed": {
+        "@type": "Country",
+        "name": "United Kingdom"
+      },
+      "isRelatedTo": {
+        "@id": "https://greatbusinessplatforms.com/ai-consultancy/#service"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://greatbusinessplatforms.com/#super-productivity-in-marketing-with-ai",
+      "name": "Super Productivity in Marketing with AI",
+      "alternateName": "AI Academy",
+      "serviceType": "AI training programme for marketing teams",
+      "url": "https://greatbusinessplatforms.com/#programmes",
+      "description": "Seven-module AI Academy programme that trains marketing professionals and business owners to use ChatGPT, Claude, Gemini and Voice AI as a unified production pipeline, covering AI content creation, automated multi-channel campaign workflows, Voice AI and AI video production and AI-powered lead generation. No coding required.",
+      "provider": {
+        "@id": "https://greatbusinessplatforms.com/#organization"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "United Kingdom"
+      },
+      "isRelatedTo": {
+        "@id": "https://greatbusinessplatforms.com/ai-training/#service"
+      },
       "audience": {
         "@type": "BusinessAudience",
-        "audienceType": "HR directors, learning and development leads and department heads"
+        "audienceType": "Marketing professionals and business owners"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://greatbusinessplatforms.com/#business-growth",
+      "name": "Business Growth Architecture",
+      "alternateName": "Business Growth",
+      "serviceType": "Go-to-market strategy",
+      "url": "https://greatbusinessplatforms.com/#programmes",
+      "description": "Go-to-market strategy programme built on the S.C.A.L.E Model, covering predictable inbound and outbound lead systems, executive sales funnels, email list building and automated nurture, digital asset and online course income systems, and executive mastermind and strategic accountability.",
+      "provider": {
+        "@id": "https://greatbusinessplatforms.com/#organization"
       },
-      "url": "https://greatbusinessplatforms.com/ai-training/"
+      "areaServed": {
+        "@type": "Country",
+        "name": "United Kingdom"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://greatbusinessplatforms.com/#scale-model",
+      "name": "S.C.A.L.E Model",
+      "alternateName": "SCALE™ GTM Optimisation System",
+      "description": "Go-to-market framework created by Sam Onigbanjo and used within the Business Growth Architecture programme. S: Strategy Audit. C: Channel Optimisation. A: AI and Automation Deployment. L: Leverage Data and Analytics. E: Execution Playbooks.",
+      "url": "https://greatbusinessplatforms.com/#programmes"
     },
     {
       "@type": "FAQPage",
@@ -555,6 +622,7 @@
     @media (min-width: 1800px) {
       html { font-size: 112.5%; }
     }
+    .dash-mark { display: inline-block; width: 0.6em; border-top: 1px solid currentColor; vertical-align: middle; }
   </style>
 </head>
 <body class="selection:bg-[#D4AF37] selection:text-[#080A0F]">
@@ -643,11 +711,11 @@
           <div class="lg:col-span-7 space-y-7">
 
             <p class="text-lg sm:text-xl text-slate-300 leading-relaxed font-normal max-w-2xl">
-              There is a quiet exhaustion that rarely gets discussed in boardrooms. It happens when revenue grows, headcount expands, and your calendar fills—yet every critical decision, client escalation, and stalled campaign still waits for your personal intervention.
+              There is a quiet exhaustion that rarely gets discussed in boardrooms. It happens when revenue grows, headcount expands, and your calendar fills, yet every critical decision, client escalation, and stalled campaign still waits for your personal intervention.
             </p>
 
             <p class="text-base text-slate-400 leading-relaxed max-w-2xl">
-              Ambition got you here, but sheer personal stamina will not take you to the next stage. Great Business Platforms delivers three specialist programmes for serious business owners, entrepreneurs, and leadership teams—<strong class="text-white font-medium">Business Workflow Development</strong>, <strong class="text-white font-medium">Super Productivity in Marketing with AI</strong>, and <strong class="text-white font-medium">Business Growth</strong>—engineered to replace human fragility with calm, self-sustaining operational architecture.
+              Ambition got you here, but sheer personal stamina will not take you to the next stage. Great Business Platforms delivers three specialist programmes for serious business owners, entrepreneurs, and leadership teams: <strong class="text-white font-medium">Business Workflow Development</strong>, <strong class="text-white font-medium">Super Productivity in Marketing with AI</strong>, and <strong class="text-white font-medium">Business Growth</strong>, engineered to replace human fragility with calm, self-sustaining operational architecture.
             </p>
 
             <div class="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3 sm:gap-4 pt-2">
@@ -692,7 +760,7 @@
                   Before You Scale the Noise: <span class="italic accent-text">The 4 Expensive Blindspots</span>
                 </h2>
                 <p class="text-sm text-slate-300 leading-relaxed">
-                  Before hiring another coordinator or subscribing to another software tool, read this concise diagnostic guide on why capable teams stall—and how to build an operation that breathes without you holding it together.
+                  Before hiring another coordinator or subscribing to another software tool, read this concise diagnostic guide on why capable teams stall, and how to build an operation that breathes without you holding it together.
                 </p>
               </div>
 
@@ -768,12 +836,12 @@
                 Most growing businesses are held together by institutional memory and heroic late nights. Most of those habits waste hours and create fragile dependency on specific people showing up every day. We design the calm, automated infrastructure that replaces that fragility.
               </p>
               <ul class="space-y-3 pt-2 text-sm text-slate-300 border-t hairline-divider">
-                <li class="flex items-start gap-2.5"><span class="accent-text font-mono">—</span><span>Business process mapping and friction audit</span></li>
-                <li class="flex items-start gap-2.5"><span class="accent-text font-mono">—</span><span>AI-powered task and communication automation</span></li>
-                <li class="flex items-start gap-2.5"><span class="accent-text font-mono">—</span><span>CRM and tool ecosystem integration</span></li>
-                <li class="flex items-start gap-2.5"><span class="accent-text font-mono">—</span><span>Standard Operating Procedures (SOPs) for scale</span></li>
-                <li class="flex items-start gap-2.5"><span class="accent-text font-mono">—</span><span>Recurring manual process elimination</span></li>
-                <li class="flex items-start gap-2.5"><span class="accent-text font-mono">—</span><span>End-to-end delivery workflow architecture</span></li>
+                <li class="flex items-start gap-2.5"><span class="accent-text font-mono" aria-hidden="true"><span class="dash-mark"></span></span><span>Business process mapping and friction audit</span></li>
+                <li class="flex items-start gap-2.5"><span class="accent-text font-mono" aria-hidden="true"><span class="dash-mark"></span></span><span>AI-powered task and communication automation</span></li>
+                <li class="flex items-start gap-2.5"><span class="accent-text font-mono" aria-hidden="true"><span class="dash-mark"></span></span><span>CRM and tool ecosystem integration</span></li>
+                <li class="flex items-start gap-2.5"><span class="accent-text font-mono" aria-hidden="true"><span class="dash-mark"></span></span><span>Standard Operating Procedures (SOPs) for scale</span></li>
+                <li class="flex items-start gap-2.5"><span class="accent-text font-mono" aria-hidden="true"><span class="dash-mark"></span></span><span>Recurring manual process elimination</span></li>
+                <li class="flex items-start gap-2.5"><span class="accent-text font-mono" aria-hidden="true"><span class="dash-mark"></span></span><span>End-to-end delivery workflow architecture</span></li>
               </ul>
             </div>
             <div class="pt-4 border-t hairline-divider">
@@ -793,15 +861,15 @@
               </div>
               <h3 class="editorial-serif text-3xl text-white">Super Productivity in Marketing with AI</h3>
               <p class="text-sm text-slate-300 leading-relaxed">
-                Your marketing team does not lack creativity; they are drowning in production bottlenecks. We train professionals and business owners to orchestrate ChatGPT, Claude, Gemini, and Voice AI as a unified production pipeline—with zero coding required.
+                Your marketing team does not lack creativity; they are drowning in production bottlenecks. We train professionals and business owners to orchestrate ChatGPT, Claude, Gemini, and Voice AI as a unified production pipeline, with zero coding required.
               </p>
               <ul class="space-y-3 pt-2 text-sm text-slate-300 border-t hairline-divider">
-                <li class="flex items-start gap-2.5"><span class="accent-text font-mono">—</span><span>ChatGPT, Claude &amp; Gemini role specialization</span></li>
-                <li class="flex items-start gap-2.5"><span class="accent-text font-mono">—</span><span>High-authority AI content creation at scale</span></li>
-                <li class="flex items-start gap-2.5"><span class="accent-text font-mono">—</span><span>Automated multi-channel campaign workflows</span></li>
-                <li class="flex items-start gap-2.5"><span class="accent-text font-mono">—</span><span>Voice AI and synthetic AI video production</span></li>
-                <li class="flex items-start gap-2.5"><span class="accent-text font-mono">—</span><span>AI-powered lead generation sequences</span></li>
-                <li class="flex items-start gap-2.5"><span class="accent-text font-mono">—</span><span>7 structured modules with practical deployment</span></li>
+                <li class="flex items-start gap-2.5"><span class="accent-text font-mono" aria-hidden="true"><span class="dash-mark"></span></span><span>ChatGPT, Claude &amp; Gemini role specialization</span></li>
+                <li class="flex items-start gap-2.5"><span class="accent-text font-mono" aria-hidden="true"><span class="dash-mark"></span></span><span>High-authority AI content creation at scale</span></li>
+                <li class="flex items-start gap-2.5"><span class="accent-text font-mono" aria-hidden="true"><span class="dash-mark"></span></span><span>Automated multi-channel campaign workflows</span></li>
+                <li class="flex items-start gap-2.5"><span class="accent-text font-mono" aria-hidden="true"><span class="dash-mark"></span></span><span>Voice AI and synthetic AI video production</span></li>
+                <li class="flex items-start gap-2.5"><span class="accent-text font-mono" aria-hidden="true"><span class="dash-mark"></span></span><span>AI-powered lead generation sequences</span></li>
+                <li class="flex items-start gap-2.5"><span class="accent-text font-mono" aria-hidden="true"><span class="dash-mark"></span></span><span>7 structured modules with practical deployment</span></li>
               </ul>
             </div>
             <div class="pt-4 border-t hairline-divider">
@@ -821,15 +889,15 @@
               </div>
               <h3 class="editorial-serif text-3xl text-white">Business Growth Architecture</h3>
               <p class="text-sm text-slate-300 leading-relaxed">
-                Nothing drains a leader faster than feast-or-famine revenue—celebrating a record quarter only to stare at an uncertain pipeline thirty days later. We install the deterministic commercial architecture that makes client acquisition calm and repeatable.
+                Nothing drains a leader faster than feast-or-famine revenue, celebrating a record quarter only to stare at an uncertain pipeline thirty days later. We install the deterministic commercial architecture that makes client acquisition calm and repeatable.
               </p>
               <ul class="space-y-3 pt-2 text-sm text-slate-300 border-t hairline-divider">
-                <li class="flex items-start gap-2.5"><span class="accent-text font-mono">—</span><span>Go-To-Market strategy (The S.C.A.L.E Model)</span></li>
-                <li class="flex items-start gap-2.5"><span class="accent-text font-mono">—</span><span>Predictable inbound &amp; outbound lead systems</span></li>
-                <li class="flex items-start gap-2.5"><span class="accent-text font-mono">—</span><span>High-converting executive sales funnels</span></li>
-                <li class="flex items-start gap-2.5"><span class="accent-text font-mono">—</span><span>Email list building and automated nurture</span></li>
-                <li class="flex items-start gap-2.5"><span class="accent-text font-mono">—</span><span>Digital asset, online course &amp; income systems</span></li>
-                <li class="flex items-start gap-2.5"><span class="accent-text font-mono">—</span><span>Executive mastermind and strategic accountability</span></li>
+                <li class="flex items-start gap-2.5"><span class="accent-text font-mono" aria-hidden="true"><span class="dash-mark"></span></span><span>Go-To-Market strategy (The S.C.A.L.E Model)</span></li>
+                <li class="flex items-start gap-2.5"><span class="accent-text font-mono" aria-hidden="true"><span class="dash-mark"></span></span><span>Predictable inbound &amp; outbound lead systems</span></li>
+                <li class="flex items-start gap-2.5"><span class="accent-text font-mono" aria-hidden="true"><span class="dash-mark"></span></span><span>High-converting executive sales funnels</span></li>
+                <li class="flex items-start gap-2.5"><span class="accent-text font-mono" aria-hidden="true"><span class="dash-mark"></span></span><span>Email list building and automated nurture</span></li>
+                <li class="flex items-start gap-2.5"><span class="accent-text font-mono" aria-hidden="true"><span class="dash-mark"></span></span><span>Digital asset, online course &amp; income systems</span></li>
+                <li class="flex items-start gap-2.5"><span class="accent-text font-mono" aria-hidden="true"><span class="dash-mark"></span></span><span>Executive mastermind and strategic accountability</span></li>
               </ul>
             </div>
             <div class="pt-4 border-t hairline-divider">
@@ -940,7 +1008,7 @@
             <span class="font-mono text-xs uppercase tracking-widest accent-text">Stage 01</span>
             <h3 class="editorial-serif text-2xl text-white">Process Audit</h3>
             <p class="text-sm text-slate-300 leading-relaxed">
-              We sit with your reality and map every recurring task in your business—uncovering the hidden bottlenecks, unwritten tribal habits, and approval delays that quietly steal twenty hours a week.
+              We sit with your reality and map every recurring task in your business, uncovering the hidden bottlenecks, unwritten tribal habits, and approval delays that quietly steal twenty hours a week.
             </p>
           </div>
 
@@ -956,7 +1024,7 @@
             <span class="font-mono text-xs uppercase tracking-widest accent-text">Stage 03</span>
             <h3 class="editorial-serif text-2xl text-white">Build and Deploy</h3>
             <p class="text-sm text-slate-300 leading-relaxed">
-              We connect AI directly into your email triage, proposal drafting, calendar scheduling, CRM, and customer data enrichment pipelines—stress-tested for reliability before going live.
+              We connect AI directly into your email triage, proposal drafting, calendar scheduling, CRM, and customer data enrichment pipelines, stress-tested for reliability before going live.
             </p>
           </div>
 
@@ -1151,7 +1219,7 @@
             </p>
 
             <p class="text-base text-slate-300 leading-relaxed">
-              Three specialist programmes—<strong class="text-white">Business Workflow Development</strong>, <strong class="text-white">Super Productivity in Marketing with AI</strong>, and <strong class="text-white">Business Growth</strong>—form a single, cohesive operating system designed to move ambitious organisations from founder-dependent hustle to scalable, deterministic commercial architecture.
+              Three specialist programmes, <strong class="text-white">Business Workflow Development</strong>, <strong class="text-white">Super Productivity in Marketing with AI</strong>, and <strong class="text-white">Business Growth</strong>, form a single, cohesive operating system designed to move ambitious organisations from founder-dependent hustle to scalable, deterministic commercial architecture.
             </p>
 
             <!-- Institutional Credentials Grid (Original Website Content) -->
@@ -1163,9 +1231,9 @@
               </div>
 
               <div class="surface-card rounded-xl p-5 space-y-1.5">
-                <span class="font-mono text-[11px] uppercase tracking-widest accent-text">Chartered &amp; Academic Pedigree</span>
+                <span class="font-mono text-[11px] uppercase tracking-widest accent-text">Professional &amp; Academic Pedigree</span>
                 <h3 class="text-sm font-semibold text-white">MABM &amp; Oxford Postgraduate</h3>
-                <p class="text-xs text-slate-300 leading-relaxed">Member of the Association of Business Mentors (MABM), Oxford University (Saïd Business School) Venture Finance &amp; Entrepreneurialism alumnus, and Enterprise Nation Accredited Provider.</p>
+                <p class="text-xs text-slate-300 leading-relaxed">Member of the Association of Business Mentors (MABM), Oxford University (Saïd Business School) Venture Finance &amp; Entrepreneurialism alumni, and Enterprise Nation Accredited AI Adviser.</p>
               </div>
             </div>
           </div>
@@ -1179,8 +1247,8 @@
                   <h2 class="editorial-serif text-3xl text-white mt-1">Sam Onigbanjo</h2>
                   <p class="text-xs text-slate-400 font-mono">BSc (Hons), MABM • Go-To-Market Architect &amp; CEO</p>
                 </div>
-                <div class="w-12 h-12 rounded-full surface-elevated flex items-center justify-center font-serif text-2xl accent-text">
-                  SO
+                <div class="w-12 h-12 rounded-full surface-elevated shrink-0" style="overflow:hidden">
+                  <img src="/images/sam-onigbanjo.webp" alt="Sam Onigbanjo, Founder and CEO of Great Business Platforms" width="48" height="48" loading="lazy" style="display:block;width:100%;height:100%;object-fit:cover">
                 </div>
               </div>
 
@@ -1195,11 +1263,11 @@
                 </div>
                 <div class="flex items-start gap-2.5">
                   <span class="accent-text font-mono">•</span>
-                  <span><strong class="text-white">Enterprise Nation Accredited Provider</strong> — Trusted advisor to high-growth UK SMEs and enterprise teams.</span>
+                  <span><strong class="text-white">Enterprise Nation Accredited AI Adviser</strong>: Trusted advisor to high-growth UK SMEs and enterprise teams.</span>
                 </div>
                 <div class="flex items-start gap-2.5">
                   <span class="accent-text font-mono">•</span>
-                  <span><strong class="text-white">Keynote &amp; C-Suite Briefings Globally</strong> — Delivered executive keynotes across London (22 Bishopsgate, Claridge’s, UK Africa Trade Expo, Africa Fashion Week London) and international summits.</span>
+                  <span><strong class="text-white">Keynote &amp; C-Suite Briefings Globally</strong>: Delivered executive keynotes across London (22 Bishopsgate, Claridge’s, UK Africa Trade Expo, Africa Fashion Week London) and international summits.</span>
                 </div>
               </div>
 
@@ -1209,7 +1277,7 @@
                   “Sam Onigbanjo’s ability to decode complex business systems and translate them into actionable, revenue-producing commercial execution is unmatched.”
                 </p>
                 <footer class="font-mono text-[10px] uppercase tracking-widest text-slate-400">
-                  — Executive Client &amp; Corporate Advisory Endorsement
+                  Executive Client &amp; Corporate Advisory Endorsement
                 </footer>
               </blockquote>
 
