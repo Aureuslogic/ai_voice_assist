@@ -253,7 +253,7 @@ footer .legal{border-top:1px solid #2f5a42;padding-top:14px;font-size:13px}
 
 <details id="about">
  <summary>Data and benchmark</summary>
- <p>When you opt in, we add an anonymous record of your answers to the Great Business Platforms Organisation AI readiness dataset. We store the job, sector, size band, location, gate answers, scores, calculator inputs and the month. We never store a name, email, company name or free text.</p>
+ <p>When you opt in, we add an anonymous record of your answers to the Great Business Platforms Organisation AI readiness dataset. We store the job, sector, size band, location, gate answers, scores, calculator inputs and the month. We never ask for a name, email, company name or free text. Our form host, Netlify, records standard technical details with each submission, such as IP address and browser type. We do not use these to identify anyone and never publish them.</p>
  <p>We publish a benchmark for a segment only when it holds enough results to say something reliable, and we publish the method and sample size beside every figure. Until then, your result is compared with nothing invented.</p>
 </details>
 
@@ -408,7 +408,7 @@ $("form").onsubmit=e=>{e.preventDefault();
  </div>
  <div class="optin">
   <h3>Add your result to the benchmark</h3>
-  <label><input type="checkbox" id="consent"> <span>Add my anonymous result to the Great Business Platforms Organisation AI readiness dataset. No name, email or company is stored. I understand it helps build a published benchmark.</span></label>
+  <label><input type="checkbox" id="consent"> <span>Add my anonymous result to the Great Business Platforms Organisation AI readiness dataset. We never ask for your name, email or company. I understand it helps build a published benchmark. <a href="#about">How we handle the data</a>.</span></label>
   <div class="actions"><button type="button" class="btn" id="send" disabled>Submit anonymously</button></div>
   <p class="status" id="status"></p>
  </div>
