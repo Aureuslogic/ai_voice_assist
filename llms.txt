@@ -1,39 +1,42 @@
-# Great Business Platforms
+# Great Business Platforms Ltd
 
-> Great Business Platforms Ltd is a London-based AI consultancy and AI training provider for business owners, entrepreneurs and leadership teams. It audits how a business works, builds AI automation into existing tools, and trains teams to use AI well and safely. Registered in England and Wales, company number 08660704.
+> Great Business Platforms Ltd (company number 08660704, registered in England and Wales, incorporated in 2013) is a London-based AI consultancy, business automation and corporate AI training provider founded by Sam Onigbanjo (MABM), Enterprise Nation Accredited AI Adviser and Saïd Business School, University of Oxford alumni.
 
-## What we do
+Great Business Platforms helps UK SMEs and leadership teams find where AI earns its keep in their business, then builds it and trains their people to use it.
 
-- AI consultancy ("build it with us"): AI readiness assessment, AI workflow audit, AI implementation roadmap, AI workflow automation, AI integration with email and CRM, and Voice AI agents for customer enquiries.
-- AI training ("teach us to do it"): corporate AI workshops, ChatGPT, Claude, Gemini and Microsoft Copilot training for marketing, HR and finance teams, Claude Training for Productivity, prompt engineering for business, AI literacy and safe AI use within UK GDPR.
-- AI enablement: audit, build, then train, in that order, so the system is used after it is built.
+Great Business Platforms has trained over 5,000 clients and is registered with the Information Commissioner's Office (ICO).
 
-## Service pages
+## Core Services
 
-- [AI consultancy](https://greatbusinessplatforms.com/ai-consultancy/): what an AI consultant delivers, the four-stage process, and answers to common questions.
-- [AI training for teams](https://greatbusinessplatforms.com/ai-training/): training by team, by tool and by skill, with safe use built in.
+- [AI Consultancy and Corporate Training](https://greatbusinessplatforms.com/): Three programmes: Business Workflow Development, Super Productivity in Marketing with AI, and Business Growth.
+- [AI Consultancy for UK Businesses](https://greatbusinessplatforms.com/ai-consultancy/): Four stages: Process Audit, System Design, Build and Deploy, and Team Enablement. Includes AI readiness assessments, CRM integration, email automation, workflow development and AI voice agents.
+- [AI Training for Teams UK](https://greatbusinessplatforms.com/ai-training/): Role-specific workshops for marketing, HR, finance and operations teams on Microsoft Copilot, Claude, ChatGPT and Gemini, including UK GDPR safe-use rules.
 
-## Programmes
+## Who We Work With
 
-- [Business Workflow Development](https://greatbusinessplatforms.com/#programmes): four stages, Process Audit, System Design, Build and Deploy, Team Enablement.
-- [Super Productivity in Marketing with AI](https://greatbusinessplatforms.com/#programmes): seven-module AI training programme, no coding required.
-- [Business Growth Architecture](https://greatbusinessplatforms.com/#programmes): go-to-market strategy built on the S.C.A.L.E Model.
+- UK small and medium-sized enterprises.
+- Corporate leadership and management teams.
+- Learning and development departments.
+- Organisations rolling out Microsoft Copilot, ChatGPT, Claude or Gemini.
 
-## Key answers
+## Research
 
-- [AI consultancy or AI training: which does your business need?](https://greatbusinessplatforms.com/#ai-consultancy-and-ai-training)
-- [Frequently asked questions](https://greatbusinessplatforms.com/#faqs)
-- [Stress-Test operational diagnostic](https://greatbusinessplatforms.com/ai-consultancy/#stress-test-diagnostic)
+- [SME AI Readiness Index](https://smeaireadinessindex.com/): 2026 global SME AI readiness score of 47/100. 61% of SMEs have touched AI, but only 24% have integrated it. Sources: OECD, JPMorgan Chase Institute, Federal Reserve, Deloitte, World Bank.
 
-## Who we serve
+The gap between trying AI and integrating it is the problem Great Business Platforms exists to close.
 
-Founders, chief executives, operations directors, HR directors, learning and development leads and department heads in the United Kingdom and internationally.
+## Frameworks
 
-## Leadership
+- SCALE™ GTM Optimisation System (S.C.A.L.E Model): proprietary go-to-market framework used within the Business Growth programme. Strategy Audit, Channel Optimisation, AI and Automation Deployment, Leverage Data and Analytics, Execution Playbooks.
 
-Sam Onigbanjo, Chief Executive Officer. Fellow of the Chartered Institute of Marketing, Saïd Business School, University of Oxford alumnus, Enterprise Nation accredited adviser.
+## Governance
+
+AI delivery follows UK GDPR, with human accountability for every AI-assisted decision. Great Business Platforms is registered with the ICO.
 
 ## Contact
 
+- Company: Great Business Platforms Ltd
+- Location: London, United Kingdom
+- Website: https://greatbusinessplatforms.com/
 - Email: aao@greatbusinessplatforms.com
-- [Book a 30-minute session](https://greatbusinessplatforms.com/#contact-global-desks)
+- [Legal, Privacy and Terms](https://greatbusinessplatforms.com/legal/)
