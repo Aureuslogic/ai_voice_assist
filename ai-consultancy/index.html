@@ -44,13 +44,24 @@
       "isPartOf": {
         "@id": "https://greatbusinessplatforms.com/#website"
       },
+      "publisher": {
+        "@id": "https://greatbusinessplatforms.com/#organization"
+      },
       "about": {
+        "@id": "https://greatbusinessplatforms.com/ai-consultancy/#service"
+      },
+      "mainEntity": {
         "@id": "https://greatbusinessplatforms.com/ai-consultancy/#service"
       },
       "breadcrumb": {
         "@id": "https://greatbusinessplatforms.com/ai-consultancy/#breadcrumb"
       },
-      "primaryImageOfPage": "https://greatbusinessplatforms.com/og-image.png",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://greatbusinessplatforms.com/og-image.png",
+        "width": 1200,
+        "height": 630
+      },
       "speakable": {
         "@type": "SpeakableSpecification",
         "cssSelector": [
@@ -81,37 +92,26 @@
     {
       "@type": "Service",
       "@id": "https://greatbusinessplatforms.com/ai-consultancy/#service",
-      "name": "AI Consultancy",
-      "serviceType": "AI consultancy",
-      "description": "AI readiness assessment, AI workflow audit, AI implementation roadmap, AI workflow automation, AI integration services, Voice AI agents and custom AI assistants for UK businesses.",
+      "name": "AI Consultancy for UK Businesses",
+      "serviceType": "Artificial Intelligence Consultancy",
       "url": "https://greatbusinessplatforms.com/ai-consultancy/",
+      "description": "London-based AI consultancy that finds where a business loses time, builds AI automation into the tools it already uses and trains the team to run it. Services: AI readiness assessment, AI workflow audit, AI implementation roadmap, AI workflow automation, AI integration services with email, CRM, calendar and customer data, and Voice AI agents and custom assistants. Delivered in four stages: Process Audit, System Design, Build and Deploy, and Team Enablement.",
       "provider": {
-        "@type": [
-          "Organization",
-          "ProfessionalService"
-        ],
+        "@type": "Organization",
         "@id": "https://greatbusinessplatforms.com/#organization",
         "name": "Great Business Platforms",
-        "url": "https://greatbusinessplatforms.com/",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "London",
-          "addressCountry": "GB"
-        }
+        "url": "https://greatbusinessplatforms.com/"
       },
-      "areaServed": [
-        {
-          "@type": "Country",
-          "name": "United Kingdom"
-        },
-        {
-          "@type": "City",
-          "name": "London"
-        }
-      ],
+      "areaServed": {
+        "@type": "Country",
+        "name": "United Kingdom"
+      },
       "audience": {
         "@type": "BusinessAudience",
-        "audienceType": "Founders, chief executives, chief technology officers and operations directors"
+        "audienceType": "Founders, chief executives and operations directors of small and mid-sized UK businesses"
+      },
+      "isRelatedTo": {
+        "@id": "https://greatbusinessplatforms.com/ai-training/#service"
       }
     },
     {
@@ -175,7 +175,10 @@
             "text": "Book a complimentary 30-minute strategy session or email aao@greatbusinessplatforms.com. We will ask what is slowing the business down and tell you plainly whether AI is the right answer."
           }
         }
-      ]
+      ],
+      "isPartOf": {
+        "@id": "https://greatbusinessplatforms.com/ai-consultancy/#webpage"
+      }
     }
   ]
 }
