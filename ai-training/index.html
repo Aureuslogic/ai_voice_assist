@@ -101,10 +101,28 @@
         "@type": "Country",
         "name": "United Kingdom"
       },
-      "audience": {
-        "@type": "BusinessAudience",
-        "audienceType": "HR directors, learning and development leads and department heads"
-      },
+      "audience": [
+        {
+          "@type": "BusinessAudience",
+          "audienceType": "HR directors, learning and development leads and department heads"
+        },
+        {
+          "@type": "BusinessAudience",
+          "audienceType": "Leadership teams"
+        },
+        {
+          "@type": "BusinessAudience",
+          "audienceType": "Marketing teams"
+        },
+        {
+          "@type": "BusinessAudience",
+          "audienceType": "HR teams"
+        },
+        {
+          "@type": "BusinessAudience",
+          "audienceType": "Finance teams"
+        }
+      ],
       "isRelatedTo": {
         "@id": "https://greatbusinessplatforms.com/ai-consultancy/#service"
       }
@@ -399,23 +417,95 @@
       <section id="by-team" class="max-w-7xl mx-auto px-6 py-16 border-b hairline-divider">
         <div class="max-w-3xl space-y-4 mb-10">
           <h2 class="editorial-serif text-3xl sm:text-4xl text-white leading-tight">AI training by team</h2>
-          <p class="text-base text-slate-300 leading-relaxed">Teams rarely want AI theory. They want to know how it helps with their own work.</p>
+          <p class="text-base text-slate-300 leading-relaxed">What should your team be able to do after an AI workshop? Start with a task they already handle. Compare the time it takes and the quality of the work before and after training.</p>
         </div>
-        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="grid lg:grid-cols-2 gap-6">
           <div class="surface-card rounded-xl p-7 space-y-4">
             <span class="font-mono text-xs uppercase tracking-widest accent-text">01</span>
-            <h3 class="editorial-serif text-2xl text-white">AI training for marketing teams</h3>
-            <p class="text-sm text-slate-300 leading-relaxed">Super Productivity in Marketing with AI is a seven-module programme covering research, copy, video and campaigns with ChatGPT, Claude, Gemini and Voice AI agents.</p>
+            <h3 class="editorial-serif text-2xl text-white">AI training for leadership teams</h3>
+            <p class="font-mono text-xs text-slate-400">Tools: Microsoft 365 Copilot, Claude, ChatGPT or Gemini.</p>
+            <dl class="space-y-4">
+              <div class="space-y-1">
+                <dt class="font-mono text-xs uppercase tracking-widest accent-text">What your team practises</dt>
+                <dd class="text-sm text-slate-300 leading-relaxed">Choose an AI pilot. Compare two processes by cost, delay and risk. Write a business case with a budget, an owner and a review date.</dd>
+              </div>
+              <div class="space-y-1">
+                <dt class="font-mono text-xs uppercase tracking-widest accent-text">How to measure progress</dt>
+                <dd class="text-sm text-slate-300 leading-relaxed">Compare cost per task before and during the pilot, including licences and staff review time.</dd>
+              </div>
+              <div class="space-y-1">
+                <dt class="font-mono text-xs uppercase tracking-widest accent-text">Safeguards and sign-off</dt>
+                <dd class="text-sm text-slate-300 leading-relaxed">The sponsor reviews supplier risks, agrees permitted uses of data and approves the pilot.</dd>
+              </div>
+            </dl>
           </div>
           <div class="surface-card rounded-xl p-7 space-y-4">
             <span class="font-mono text-xs uppercase tracking-widest accent-text">02</span>
-            <h3 class="editorial-serif text-2xl text-white">AI training for HR teams</h3>
-            <p class="text-sm text-slate-300 leading-relaxed">Practical use of AI in everyday HR work, with particular care over personal data and the decisions that must stay with a person.</p>
+            <h3 class="editorial-serif text-2xl text-white">AI training for marketing teams</h3>
+            <p class="font-mono text-xs text-slate-400">Tools: Claude, ChatGPT or Gemini.</p>
+            <dl class="space-y-4">
+              <div class="space-y-1">
+                <dt class="font-mono text-xs uppercase tracking-widest accent-text">What your team practises</dt>
+                <dd class="text-sm text-slate-300 leading-relaxed">Turn a brief into a campaign. Use an approved audience brief to draft a proposal, a client email and a LinkedIn post with a consistent message.</dd>
+              </div>
+              <div class="space-y-1">
+                <dt class="font-mono text-xs uppercase tracking-widest accent-text">How to measure progress</dt>
+                <dd class="text-sm text-slate-300 leading-relaxed">Track time from brief to approval and the number of revisions each piece needs.</dd>
+              </div>
+              <div class="space-y-1">
+                <dt class="font-mono text-xs uppercase tracking-widest accent-text">Safeguards and sign-off</dt>
+                <dd class="text-sm text-slate-300 leading-relaxed">Keep client data out of public prompts. An editor checks claims, usage rights and brand voice before release.</dd>
+              </div>
+            </dl>
+            <p class="text-sm text-slate-400 leading-relaxed border-t hairline-divider pt-4">Super Productivity in Marketing with AI is a seven-module programme covering research, copy, video and campaigns with ChatGPT, Claude, Gemini and Voice AI agents.</p>
           </div>
           <div class="surface-card rounded-xl p-7 space-y-4">
             <span class="font-mono text-xs uppercase tracking-widest accent-text">03</span>
+            <h3 class="editorial-serif text-2xl text-white">AI training for HR teams</h3>
+            <p class="font-mono text-xs text-slate-400">Tools: Microsoft 365 Copilot or Claude.</p>
+            <dl class="space-y-4">
+              <div class="space-y-1">
+                <dt class="font-mono text-xs uppercase tracking-widest accent-text">What your team practises</dt>
+                <dd class="text-sm text-slate-300 leading-relaxed">Prepare a structured interview. Turn a role description into interview questions and a scorecard. Test the criteria against fictional answers.</dd>
+              </div>
+              <div class="space-y-1">
+                <dt class="font-mono text-xs uppercase tracking-widest accent-text">How to measure progress</dt>
+                <dd class="text-sm text-slate-300 leading-relaxed">Track preparation time and how often interviewers need to clarify a scoring criterion.</dd>
+              </div>
+              <div class="space-y-1">
+                <dt class="font-mono text-xs uppercase tracking-widest accent-text">Safeguards and sign-off</dt>
+                <dd class="text-sm text-slate-300 leading-relaxed">Use fictional candidate records. HR checks for bias and relevance. The panel assesses candidates and makes hiring decisions.</dd>
+              </div>
+            </dl>
+            <p class="text-sm text-slate-400 leading-relaxed border-t hairline-divider pt-4">Personal data gets particular care, and decisions about people always stay with a person.</p>
+          </div>
+          <div class="surface-card rounded-xl p-7 space-y-4">
+            <span class="font-mono text-xs uppercase tracking-widest accent-text">04</span>
             <h3 class="editorial-serif text-2xl text-white">AI training for finance teams</h3>
-            <p class="text-sm text-slate-300 leading-relaxed">Practical use of AI for the routine work of a finance team, with the checks needed before any figure is relied on.</p>
+            <p class="font-mono text-xs text-slate-400">Tools: Microsoft 365 Copilot in Excel or Teams, or Claude.</p>
+            <dl class="space-y-4">
+              <div class="space-y-1">
+                <dt class="font-mono text-xs uppercase tracking-widest accent-text">What your team practises</dt>
+                <dd class="text-sm text-slate-300 leading-relaxed">Explain a budget variance. Use sample figures to draft a board summary. Separate confirmed causes from open questions and document the checks for next month.</dd>
+              </div>
+              <div class="space-y-1">
+                <dt class="font-mono text-xs uppercase tracking-widest accent-text">How to measure progress</dt>
+                <dd class="text-sm text-slate-300 leading-relaxed">Compare preparation time and count corrections after the first review.</dd>
+              </div>
+              <div class="space-y-1">
+                <dt class="font-mono text-xs uppercase tracking-widest accent-text">Safeguards and sign-off</dt>
+                <dd class="text-sm text-slate-300 leading-relaxed">Use approved accounts and files. The finance lead verifies each figure against its source and records sign-off.</dd>
+              </div>
+            </dl>
+            <p class="text-sm text-slate-400 leading-relaxed border-t hairline-divider pt-4">The same approach applies to the routine work of a finance team: no figure is relied on until it has been checked.</p>
+          </div>
+        </div>
+        <p class="max-w-3xl mt-8 text-xs text-slate-400 leading-relaxed">Exercises vary with your team's experience, software licences and approved uses of AI. Only enrolled workshop participants receive the full departmental prompt packs and standard operating procedure templates.</p>
+        <div class="max-w-3xl mt-8 space-y-5">
+          <p class="text-base text-slate-300 leading-relaxed">Which task takes your team too long? Bring one example and a list of the tools your organisation approves.</p>
+          <div class="flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-4">
+            <a href="/#contact-global-desks" class="px-6 py-3.5 rounded text-sm font-semibold accent-bg transition text-center">Book a 30-Minute Session</a>
+            <a href="mailto:aao@greatbusinessplatforms.com?subject=AI%20training%20for%20our%20team" class="text-sm accent-text underline hover:text-white transition text-center">Or discuss a workshop by email</a>
           </div>
         </div>
       </section>
