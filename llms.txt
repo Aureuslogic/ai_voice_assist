@@ -19,11 +19,9 @@ Great Business Platforms has trained over 5,000 clients and is registered with t
 - Learning and development departments.
 - Organisations rolling out Microsoft Copilot, ChatGPT, Claude or Gemini.
 
-## Research
+## Tools
 
-- [SME AI Readiness Index](https://smeaireadinessindex.com/): 2026 global SME AI readiness score of 47/100. 61% of SMEs have touched AI, but only 24% have integrated it. Sources: OECD, JPMorgan Chase Institute, Federal Reserve, Deloitte, World Bank.
-
-The gap between trying AI and integrating it is the problem Great Business Platforms exists to close.
+- [Organisation AI Readiness Tool](https://greatbusinessplatforms.com/ai-readiness/): Free self assessment, about eight minutes. Checks one recurring job against five pillars of readiness (Commercial case, Workflow, Data and permissions, People and accountability, Evidence of return), sizes the return in pounds and gives a decision and a 30 day plan. Method version 1.0, published in full. Sources include the DSIT AI adoption survey 2026 and ONS management practices and technology adoption, 2023. Self assessment only. Not a certification, audit, or legal, regulatory or financial advice.
 
 ## Frameworks
 

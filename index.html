@@ -123,16 +123,17 @@
       "givenName": "Sam",
       "familyName": "Onigbanjo",
       "honorificSuffix": "MABM",
-      "jobTitle": "Founder and Chief Executive Officer",
+      "jobTitle": ["Founder and Chief Executive Officer", "Agentic AI Architect", "Go-To-Market Architect"],
       "url": "https://samonigbanjo.com/",
       "image": {
         "@type": "ImageObject",
         "url": "https://greatbusinessplatforms.com/images/sam-onigbanjo.webp",
         "contentUrl": "https://greatbusinessplatforms.com/images/sam-onigbanjo.webp",
         "width": 600,
-        "height": 600
+        "height": 600,
+        "caption": "Sam Onigbanjo (MABM), Founder and CEO of Great Business Platforms Ltd"
       },
-      "description": "Founder and CEO of Great Business Platforms, Go-To-Market Architect and Enterprise Nation Accredited AI Adviser. Member of the Association of Business Mentors and Saïd Business School, University of Oxford alumni (Venture Finance and Entrepreneurialism). Works on applied AI, corporate AI training, business automation and commercial growth.",
+      "description": "Founder and CEO of Great Business Platforms Ltd, Agentic AI Architect and Go-To-Market Architect. Enterprise Nation Accredited AI Adviser, Member of the Association of Business Mentors and Saïd Business School, University of Oxford alumni (Venture Finance and Entrepreneurialism). Works on applied AI, corporate AI training, workflow automation, business mentoring and commercial growth.",
       "worksFor": {
         "@id": "https://greatbusinessplatforms.com/#organization"
       },
@@ -162,7 +163,12 @@
         "Go-To-Market Strategy",
         "Business Mentoring",
         "Commercial Strategy",
-        "Business Process Optimisation"
+        "Business Process Optimisation",
+        "AI Consultancy",
+        "Business Process Automation",
+        "Responsible AI Adoption",
+        "Venture Finance",
+        "Business Growth"
       ],
       "sameAs": [
         "https://www.linkedin.com/in/samonigbanjo/",
@@ -202,9 +208,14 @@
         "width": 1200,
         "height": 630
       },
-      "mentions": {
-        "@id": "https://greatbusinessplatforms.com/#scale-model"
-      },
+      "mentions": [
+        {
+          "@id": "https://greatbusinessplatforms.com/#scale-model"
+        },
+        {
+          "@id": "https://greatbusinessplatforms.com/ai-readiness/#tool"
+        }
+      ],
       "speakable": {
         "@type": "SpeakableSpecification",
         "cssSelector": [
@@ -320,7 +331,8 @@
       "name": "S.C.A.L.E Model",
       "alternateName": "SCALE™ GTM Optimisation System",
       "description": "Go-to-market framework created by Sam Onigbanjo and used within the Business Growth Architecture programme. S: Strategy Audit. C: Channel Optimisation. A: AI and Automation Deployment. L: Leverage Data and Analytics. E: Execution Playbooks.",
-      "url": "https://greatbusinessplatforms.com/#programmes"
+      "url": "https://greatbusinessplatforms.com/#programmes",
+      "creator": { "@id": "https://samonigbanjo.com/#person" }
     },
     {
       "@type": "FAQPage",
@@ -622,6 +634,27 @@
     @media (min-width: 1800px) {
       html { font-size: 112.5%; }
     }
+    /* Homepage executive summary */
+    .executive-summary { max-width: 42rem; }
+    .executive-summary p a { color: #fff; text-decoration: underline; text-underline-offset: 4px; text-decoration-color: var(--accent); }
+    .executive-summary p a:hover { color: var(--accent); }
+    .executive-summary-actions a { text-align: center; }
+    .founder-text-link a { color: #cbd5e1; text-decoration: underline; text-underline-offset: 4px; text-decoration-color: var(--accent); }
+    .founder-text-link a:hover { color: var(--accent); }
+    .ai-readiness-feature { max-width: 42rem; }
+    .ai-readiness-pillars { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem; margin: 0; }
+    .ai-readiness-pillars > div { display: flex; flex-direction: column-reverse; justify-content: flex-end; gap: 0.25rem; padding-top: 0.75rem; border-top: 1px solid var(--border-strong); min-width: 0; }
+    .ai-readiness-pillars dd { margin: 0; font-family: "Instrument Serif", Georgia, serif; font-size: 2.25rem; line-height: 1; color: var(--accent); }
+    .ai-readiness-pillars dt { font-size: 0.875rem; line-height: 1.35; color: #cbd5e1; overflow-wrap: break-word; }
+    @media (min-width: 640px) { .ai-readiness-pillars { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+    @media (min-width: 1024px) { .ai-readiness-pillars { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+    .founder-photo { width: 80px; height: 80px; overflow: hidden; }
+    .founder-photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
+    @media (min-width: 768px) { .founder-photo { width: 96px; height: 96px; } }
+    .founder-bio strong { font-weight: 600; }
+    .founder-profile-links a { color: #fff; text-decoration: underline; text-underline-offset: 4px; text-decoration-color: var(--accent); }
+    .founder-profile-links a:hover { color: var(--accent); }
+    #about { scroll-margin-top: 6rem; }
     .dash-mark { display: inline-block; width: 0.6em; border-top: 1px solid currentColor; vertical-align: middle; }
   </style>
 </head>
@@ -745,6 +778,35 @@
                 <div class="text-xs font-mono uppercase tracking-wider text-slate-400 mt-0.5">Businesses Coached</div>
               </div>
             </div>
+
+            <!-- Executive summary: what Great Business Platforms does -->
+            <section id="what-we-do" aria-labelledby="what-we-do-heading" class="executive-summary pt-8 border-t hairline-divider space-y-5">
+              <h2 id="what-we-do-heading" class="editorial-serif text-3xl sm:text-4xl text-white leading-tight">What Great Business Platforms Does</h2>
+              <p class="text-base text-slate-300 leading-relaxed">Great Business Platforms Ltd is a London-based <a href="/ai-consultancy/">AI consultancy</a> and <a href="/ai-training/">corporate AI training provider</a>. We help UK SMEs and leadership teams find where AI earns its keep in their business, then build it and train their people to use it.</p>
+              <p class="text-base text-slate-300 leading-relaxed">Not sure where to start? Our free <a href="/ai-readiness/">Organisation AI Readiness Tool</a> checks one recurring job against five pillars of readiness, sizes the return in pounds and gives you a decision and a 30 day plan. It takes about eight minutes.</p>
+              <p class="text-base text-slate-300 leading-relaxed">Every engagement follows four stages: <strong class="text-white font-medium">Process Audit, System Design, Build and Deploy, and Team Enablement.</strong> We find where time and money leak, build AI around the way you already work, and train your team to use it safely, with human accountability for every AI-assisted decision.</p>
+              <p class="text-base text-slate-300 leading-relaxed">Led by founder and CEO <a href="#about" onclick="openFounderProfile()">Sam Onigbanjo (MABM)</a>, Enterprise Nation Accredited AI Adviser. Over 5,000 clients trained.</p>
+              <div class="executive-summary-actions flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3 sm:gap-4 pt-2">
+                <a href="/ai-consultancy/" class="px-6 py-3.5 rounded text-sm font-semibold accent-bg transition">Explore AI Consultancy</a>
+                <a href="/ai-training/" class="px-6 py-3.5 rounded text-sm font-medium btn-outline">Explore Corporate AI Training</a>
+              </div>
+              <p class="founder-text-link text-sm text-slate-400"><a href="#about" onclick="openFounderProfile()">Learn more about our founder, Sam Onigbanjo</a></p>
+            </section>
+
+            <!-- Organisation AI Readiness Tool feature -->
+            <section id="ai-readiness" aria-labelledby="ai-readiness-heading" class="ai-readiness-feature pt-8 border-t hairline-divider space-y-5">
+              <h3 id="ai-readiness-heading" class="editorial-serif text-2xl sm:text-3xl text-white leading-tight">Where will AI earn its keep in your business?</h3>
+              <p class="text-base text-slate-300 leading-relaxed">The Organisation AI Readiness Tool scores one job across five pillars:</p>
+              <dl class="ai-readiness-pillars">
+                <div><dt>Commercial case</dt><dd>25%</dd></div>
+                <div><dt>Workflow</dt><dd>20%</dd></div>
+                <div><dt>Data and permissions</dt><dd>20%</dd></div>
+                <div><dt>People and accountability</dt><dd>20%</dd></div>
+                <div><dt>Evidence of return</dt><dd>15%</dd></div>
+              </dl>
+              <p class="pt-1"><a href="/ai-readiness/" class="inline-block px-6 py-3.5 rounded text-sm font-semibold accent-bg transition">Start the free readiness check</a></p>
+              <p class="text-xs text-slate-400 leading-relaxed">Method version 1.0, published in full. Self assessment only. Not a certification, audit, or legal, regulatory or financial advice.</p>
+            </section>
           </div>
 
           <!-- Right Column: Editorial Briefing & Direct Ebook Lead Capture -->
@@ -1239,22 +1301,28 @@
           </div>
 
           <!-- Founder & Executive Leadership Profile Card (Original Website Content) -->
-          <div class="lg:col-span-5">
+          <div id="about" class="lg:col-span-5">
             <div class="surface-card rounded-xl p-8 space-y-6">
-              <div class="flex items-center justify-between border-b hairline-divider pb-4">
+              <div class="flex items-center justify-between gap-4 border-b hairline-divider pb-4">
                 <div>
                   <span class="font-mono text-[11px] uppercase tracking-widest accent-text block">Executive Leadership Profile</span>
                   <h2 class="editorial-serif text-3xl text-white mt-1">Sam Onigbanjo</h2>
-                  <p class="text-xs text-slate-400 font-mono">BSc (Hons), MABM • Go-To-Market Architect &amp; CEO</p>
+                  <p class="text-sm text-slate-200 mt-1">Founder &amp; CEO | Agentic AI Architect | Go-To-Market Architect</p>
+                  <p class="text-xs text-slate-400 font-mono mt-1">BSc (Hons), MABM • Go-To-Market Architect &amp; CEO</p>
                 </div>
-                <div class="w-12 h-12 rounded-full surface-elevated shrink-0" style="overflow:hidden">
-                  <img src="/images/sam-onigbanjo.webp" alt="Sam Onigbanjo, Founder and CEO of Great Business Platforms" width="48" height="48" loading="lazy" style="display:block;width:100%;height:100%;object-fit:cover">
+                <div class="founder-photo rounded-full surface-elevated shrink-0">
+                  <img src="/images/sam-onigbanjo.webp" alt="Sam Onigbanjo (MABM), Founder and CEO of Great Business Platforms Ltd" width="96" height="96" loading="lazy">
                 </div>
               </div>
 
-              <p class="text-sm text-slate-300 leading-relaxed">
-                Sam Onigbanjo is the Chief Executive Officer of Great Business Platforms Ltd, Founder of the <strong class="text-white">AI Academy for Beginners</strong> and the <strong class="text-white">Revenue 1st AI Community</strong>, and an internationally recognised Go-To-Market Architect and AI Prompt Engineer.
-              </p>
+              <div class="founder-bio space-y-4 text-sm text-slate-300 leading-relaxed">
+                <p>Sam Onigbanjo (MABM) founded Great Business Platforms and leads it as Chief Executive Officer. He is an Enterprise Nation Accredited AI Adviser, a Member of the Association of Business Mentors, and Saïd Business School, University of Oxford alumni (Venture Finance &amp; Entrepreneurialism).</p>
+                <p>For over 20 years he has worked where commercial strategy meets delivery. Today that means building agentic AI systems, automating workflows and teaching leadership teams to use AI with confidence. He is also the founder of the AI Academy for Beginners and the Revenue 1st AI Community, and an AI Prompt Engineer.</p>
+                <p>Under his leadership, Great Business Platforms has trained more than 5,000 clients and coached over 1,000 businesses.</p>
+                <p>Sam created the <strong class="accent-text">SCALE™ GTM Optimisation System</strong>: Strategy Audit, Channel Optimisation, AI and Automation Deployment, Leverage Data and Analytics, and Execution Playbooks.</p>
+                <p>His work starts with one question:</p>
+                <p class="editorial-serif italic text-lg text-white leading-snug"><strong>Where can AI create measurable value for this organisation, and how will its leadership know it has worked?</strong></p>
+              </div>
 
               <div class="space-y-2.5 text-xs text-slate-300 border-y hairline-divider py-4">
                 <div class="flex items-start gap-2.5">
@@ -1286,6 +1354,8 @@
                   Book an Executive Briefing or Keynote
                 </a>
               </div>
+
+              <p class="founder-profile-links text-xs text-slate-400">Services: <a href="/ai-consultancy/">AI Consultancy</a> and <a href="/ai-training/">Corporate AI Training</a></p>
             </div>
           </div>
         </div>
@@ -1559,6 +1629,20 @@
         }
       }
     }
+
+    // Opens the About view at the founder profile (used by #about links)
+    function openFounderProfile() {
+      switchPrimaryView('about');
+      setTimeout(() => {
+        scrollToElement('about');
+      }, 60);
+    }
+    if (location.hash === '#about') {
+      document.addEventListener('DOMContentLoaded', openFounderProfile);
+    }
+    window.addEventListener('hashchange', () => {
+      if (location.hash === '#about') openFounderProfile();
+    });
 
     function navigateSection(sectionId) {
       switchPrimaryView('home');
