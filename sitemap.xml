@@ -1,23 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://greatbusinessplatforms.com/</loc>
-    <lastmod>2026-11-17</lastmod>
-  </url>
-  <url>
-    <loc>https://greatbusinessplatforms.com/ai-consultancy/</loc>
-    <lastmod>2026-11-16</lastmod>
-  </url>
-  <url>
-    <loc>https://greatbusinessplatforms.com/ai-training/</loc>
-    <lastmod>2026-11-16</lastmod>
-  </url>
-  <url>
-    <loc>https://greatbusinessplatforms.com/legal/</loc>
-    <lastmod>2026-11-17</lastmod>
-  </url>
-  <url>
-    <loc>https://greatbusinessplatforms.com/ai-readiness/</loc>
-    <lastmod>2026-12-13</lastmod>
-  </url>
+  <url><loc>https://greatbusinessplatforms.com/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://greatbusinessplatforms.com/ai-consultancy/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://greatbusinessplatforms.com/workflow-automation/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://greatbusinessplatforms.com/ai-training/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://greatbusinessplatforms.com/marketing-ai-training/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://greatbusinessplatforms.com/worked-examples/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://greatbusinessplatforms.com/engagements/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://greatbusinessplatforms.com/about/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://greatbusinessplatforms.com/ai-readiness/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://greatbusinessplatforms.com/contact/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://greatbusinessplatforms.com/legal/</loc><lastmod>2026-12-24</lastmod></url>
 </urlset>

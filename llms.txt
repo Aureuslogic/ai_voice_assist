@@ -12,6 +12,12 @@ Great Business Platforms has trained over 5,000 clients and is registered with t
 - [AI Consultancy for UK Businesses](https://greatbusinessplatforms.com/ai-consultancy/): Four stages: Process Audit, System Design, Build and Deploy, and Team Enablement. Includes AI readiness assessments, CRM integration, email automation, workflow development and AI voice agents.
 - [AI Training for Teams UK](https://greatbusinessplatforms.com/ai-training/): Role-specific workshops for marketing, HR, finance and operations teams on Microsoft Copilot, Claude, ChatGPT and Gemini, including UK GDPR safe-use rules.
 
+- [Workflow Automation for UK Teams](https://greatbusinessplatforms.com/workflow-automation/): Moves routine information between systems and directs unusual cases to a person.
+- [AI Marketing Training, Seven Modules](https://greatbusinessplatforms.com/marketing-ai-training/): The module by module curriculum.
+- [Scope and Costs](https://greatbusinessplatforms.com/engagements/): What shapes the fee. The first 30 minute conversation is free.
+- [Worked Examples](https://greatbusinessplatforms.com/worked-examples/): Illustrative calculations that separate a better process from the extra contribution of AI.
+- [About Sam Onigbanjo](https://greatbusinessplatforms.com/about/): Founder and CEO.
+
 ## Who We Work With
 
 - UK small and medium-sized enterprises.
